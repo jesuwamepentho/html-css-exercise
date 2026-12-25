@@ -1,0 +1,317 @@
+
+  body {
+    background-color: black;
+    color: white;
+    padding-left: 10px;
+    font-family: Arial;
+  }
+    
+
+   p {
+    margin-top: 0;
+   }
+
+    
+
+  .Exercise-title {
+    font-size: 18px;
+    text-decoration: underline;
+    margin-bottom: 3px;
+  }
+
+  .Exercise-instruction {
+    font-size: 14px;
+    margin-bottom: 3px;
+  }
+
+  .option {
+    font-size: 13px;
+    color: gray;
+    margin-bottom: 10px;
+  }
+   .label-1 {
+    font-size: 14px;
+    margin-bottom: 3px;
+   }
+
+  .Text-type {
+    font-family: Tahoma;
+    background-color: white;
+    color: black;
+    font-size: 16px;
+    font-weight: bold;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    width: 175px;
+    text-align: center;
+    border-radius: 2px;
+  }
+
+  .label-2 {
+    font-size: 14px;
+    margin-bottom: 3px;
+  }
+
+  .ember-sales {
+    background-color: white;
+    font-family: Arial;
+    font-size: 16px;
+    font-weight: bold;
+    color: black;
+    width: 220px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    text-align: center;
+    line-height: 21px;
+    border-radius: 2px;
+  }
+  .sales-ending {
+    color: rgb(226, 59, 59);
+    padding-right: 98px;
+    font-size: 12px;
+    font-style: italic;
+    font-weight: normal;
+  }
+
+  .label-3 {
+    font-size: 13px;
+    margin-bottom: 3px;
+  }
+
+  .CSS-course {
+    font-family: Verdana;
+    background-color: white;
+    color: black;
+    width: 200px;
+    padding-left: 5px;
+    border-radius: 2px;
+  }
+
+  .TITLE {
+    display: block;
+    font-size: 14PX;
+    font-weight: bold;
+    
+  }
+  .LEVEL {
+    display: block;
+    font-size: 10px;
+    color: gray;
+    margin-bottom: 13px;
+  }
+  .info {
+    display: block;
+    font-size: 11px;
+    margin-bottom: 13px;
+  }
+
+  .start {
+    background-color: rgb(25, 145, 77);
+    color: white;
+    font-size: 12px;
+    border-radius: 3px;
+    cursor: pointer;
+    border: none;
+    width: 75px;
+    height: 25px;
+    text-align: center;
+    margin-bottom: 9px;
+    transition: 0.3s,
+    opacity 0.4s;
+  }
+
+  .start:hover {
+    width: 39%;
+  }
+
+  .start:hover {
+    opacity: 0.9;
+  }
+
+  .business-info {
+    background-color: white;
+    color: black;
+    font-family: Arial;
+    width: 225px;
+    text-align: center;
+    height: 75px;
+  }
+   
+  .question {
+    font-size: 15px;
+    font-weight: bold;
+    display: block;
+    margin-bottom: 10px;
+    padding-top: 5px;
+  }
+   .ads {
+   font-size: 9px;
+   display: block;
+   margin-bottom: 9px;
+   font-weight: bold;
+   }
+
+   .learn-link {
+    color: rgb(60, 153, 240);
+    font-size: 10px;
+    cursor: pointer;
+   }
+    .learn-link:hover {
+      text-decoration: underline;
+
+    }
+    .label-4 {
+      margin-bottom: 1px;
+      font-size: 13px;
+    }
+
+    .label-5 {
+      margin-bottom: 1px;
+      font-size: 13px;
+    }
+
+    .price-tag {
+    font-family: Arial;
+    background-color: white;
+    color: black;
+    text-align: center;
+    cursor: pointer;
+    width: 258px;
+    height: 105px;
+    padding: 5px;
+    }
+
+    .ty-1 {
+      color: rgb(202, 137, 16);
+      font-size: 9px;
+      display: block;
+      margin-bottom: 2px;
+    }
+
+     .ty-2 {
+      font-size: 14px;
+      font-weight: bold;
+      display: block;
+      margin-bottom: 4px;
+     }
+
+     .ty-3 {
+      font-size: 23px;
+      font-weight: bold;
+      display: block;
+      margin-bottom: 4px;
+     }
+
+     .ty-4 {
+      font-size: 9px;
+      color: grey;
+      display: block;
+      margin-bottom: 5px;
+     }
+    
+     .bb-button {
+      font-size: 7px;
+      color: white;
+      width: 29px;
+      height: 17px;
+      background-color: blue;
+      border: none;
+      border-radius: 9px;
+      cursor: pointer;
+     }
+
+     .bb-button:hover {
+     width: 12%;
+     }
+     
+
+     .label-6 {
+      margin-bottom: 1px;
+      font-size: 13px;
+     }
+
+     .rate {
+      font-family: Arial;
+      background-color: white;
+      width: 180px;
+      height: 50px;
+      color: #000000;
+      padding: 6px;
+
+     }
+
+     .rate-1 {
+      font-size: 19px;
+      font-weight: bold;
+     }
+
+     .ct-rate {
+     color: rgb(2, 117, 2);
+     font-size: 10px;
+     display: block;
+     margin-bottom: 3px;
+     }
+
+     .d {
+      color: grey;
+      font-size: 11px;
+     }
+
+     .t-diff {
+      color: grey;
+      font-size: 11px;
+     }
+
+     .div {
+      color: rgb(163, 24, 24);
+      font-size: 11px;
+      display: inline;
+     }
+
+     .label-7 {
+      margin-bottom: 1px;
+      font-size: 13px;
+     }
+
+     .f-code {
+      font-family: Arial;
+      background-color: white;
+      width: 375px;
+      height: 85px;
+      padding: 4px;
+      color: black;
+     }
+
+     .f2-code {
+      font-weight: bold;
+      font-size: 12px;
+      
+      
+     }
+     .f3-code {
+      color: grey;
+      font-size: 12px;
+     }
+
+     .info {
+      font-size: 12px;
+      line-height: 14px;
+      display: block;
+      margin-top: 5px;
+     }
+
+     .chp {
+      color: rgb(114, 201, 235);
+     }
+
+     .ills {
+      font-size: 12px;
+     }
+      
+
+     
+     
+
+
+
+
